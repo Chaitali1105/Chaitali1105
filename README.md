@@ -12,11 +12,26 @@
 
 **Building meaningful software, one problem at a time.**
 
-[About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technical-toolkit) · [Achievements](#achievements--recognition) · [Research](#research--innovation) · [Experience](#experience--community) · [Certifications](#certifications--training) · [Contact](#lets-connect)
+[About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technical-toolkit) · [Achievements](#achievements--recognition) · [Research](#research--innovation) · [Experience](#experience--community) · [Certifications](#certifications--training) · [GitHub analytics](#-github-analytics) · [Contact](#lets-connect)
 
 </div>
 
 <img src="./assets/highlights.svg" width="100%" alt="Top 50 Google Solution Challenge, first prize at Aavishkar, two patent applications filed, three flagship projects"/>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="380" alt="Animated coder typing at a desk under a lamp with a potted plant"/>
+</p>
+<p align="center">
+  <sub>Animation from the <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a> collection.</sub>
+</p>
+
+## 💜 Thanks for visiting
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Chaitali1105&amp;label=Profile%20Views&amp;color=7c3aed&amp;style=flat-square" alt="Profile view counter" />
+</p>
+
+<sub>Counter tracks badge views, not unique visitors.</sub>
 
 ## About me
 
@@ -94,6 +109,10 @@ A decentralized science publishing concept combining blockchain provenance, dist
 
 ## Technical toolkit
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,html,css,react,nodejs,spring,mysql,git,github,vscode,vercel&amp;perline=8" alt="Java, Python, C, C++, JavaScript, TypeScript, HTML, CSS, React, Node.js, Spring, MySQL, Git, GitHub, VS Code and Vercel" width="480"/>
+</p>
+
 **Primary stack** — Java · Spring Boot · React · JavaScript · MySQL · REST APIs
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-006AC7?style=flat-square&logo=microsoftazure&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
@@ -109,6 +128,21 @@ A decentralized science publishing concept combining blockchain provenance, dist
 | **Mobile** | Android Studio · Android SDK · Kotlin · Java · SQLite · Android APIs |
 | **Tools & cloud** | Azure · Git · GitHub · Postman · VS Code · PyCharm · XAMPP · MySQL Workbench · Oracle SQL Developer · Render · Vercel |
 | **Core computer science** | DSA · OOP · Operating Systems · Computer Networks · DBMS · Software Engineering · Cloud Computing · Big Data Analytics |
+
+## 🧠 Coding journey
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JAVA-DSA%20%26%20OOP-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java — DSA and OOP"/>
+  <img src="https://img.shields.io/badge/MYSQL-QUERIES%20%26%20DBMS-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL — queries and DBMS"/>
+  <img src="https://img.shields.io/badge/SPRING%20BOOT-REST%20APIs-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot — REST APIs"/>
+  <img src="https://img.shields.io/badge/PRACTICE-HACKERRANK-20B85A?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank practice"/>
+</p>
+
+<p align="center">
+  <b>Think → Analyze → Code → Debug → Optimize → Learn</b>
+</p>
+
+**Currently learning:** advanced Java and Spring Boot · backend architecture · AI integration · data structures and problem-solving.
 
 ## Achievements & recognition
 
@@ -181,6 +215,42 @@ Two patent applications filed in September 2026:
 
 </details>
 
+## 📊 GitHub analytics
+
+<p align="center">
+  <a href="https://github.com/Chaitali1105">
+    <img src="https://streak-stats.demolab.com?user=Chaitali1105&amp;theme=tokyonight&amp;hide_border=false&amp;border_radius=10&amp;date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak — total contributions, current streak and longest streak" width="80%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Chaitali1105">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chaitali1105&amp;theme=github_dark" alt="GitHub contribution statistics" width="43%"/>
+  </a>
+  <a href="https://github.com/Chaitali1105?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chaitali1105&amp;theme=github_dark" alt="Most used repository languages" width="43%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Chaitali1105">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chaitali1105&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="Recent GitHub contribution activity graph" width="100%"/>
+  </a>
+</p>
+
+<sub>Live cards use public GitHub activity; totals and streaks can change as activity is updated.</sub>
+
+### 🔥 Most used languages & technologies
+
+- ☕ Java — backend development, OOP and algorithms
+- 🐍 Python — AI and ML exploration
+- 🌐 JavaScript & TypeScript — modern web applications
+- ⚛️ React — component-based frontend development
+- 🟢 Node.js — backend APIs
+- 🗄️ SQL — relational databases
+
+The language chart above reflects public repository data, not skill proficiency.
+
 ## Developer activity
 
 Explore my work, problem-solving practice and open-source activity in one place.
@@ -190,6 +260,10 @@ Explore my work, problem-solving practice and open-source activity in one place.
 | **GitHub** | [Repositories and source code](https://github.com/Chaitali1105?tab=repositories) · [Profile and contribution history](https://github.com/Chaitali1105) |
 | **HackerRank** | [Coding practice and Java certification](https://www.hackerrank.com/profile/chaitali1105) |
 | **LinkedIn** | [Professional updates and network](https://www.linkedin.com/in/chaitali-mhetras-86650025a) |
+
+## 🌟 Quote
+
+> “Learn with purpose. Build with curiosity. Debug with patience. Repeat.”
 
 ## Let's connect
 

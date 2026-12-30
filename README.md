@@ -1,16 +1,213 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Chaitali1105/Chaitali1105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.svg" alt="Chaitali Mhetras — Java and Full-Stack Developer, open to opportunities" width="100%"/>
 
-Here are some ideas to get you started:
+<a href="https://chaitali1105.github.io/"><img src="./assets/portfolio.svg" alt="PORTFOLIO" width="120"/></a>
+<a href="https://www.linkedin.com/in/chaitali-mhetras-86650025a"><img src="./assets/linkedin.svg" alt="LINKEDIN" width="120"/></a>
+<a href="https://leetcode.com/u/chaitali1105/"><img src="./assets/leetcode.svg" alt="LEETCODE" width="120"/></a>
+<a href="https://www.hackerrank.com/profile/chaitali1105"><img src="./assets/hackerrank.svg" alt="HACKERRANK" width="120"/></a>
+<a href="https://drive.google.com/file/d/1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT/view?usp=sharing"><img src="./assets/resume.svg" alt="RESUME" width="120"/></a>
+<a href="mailto:chaitali1105@gmail.com"><img src="./assets/email.svg" alt="EMAIL" width="120"/></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+**Building meaningful software, one problem at a time.**
+
+[About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technical-toolkit) · [Achievements](#achievements--recognition) · [Research](#research--innovation) · [Experience](#experience--community) · [Certifications](#certifications--training) · [Contact](#lets-connect)
+
+</div>
+
+<img src="./assets/highlights.svg" width="100%" alt="Top 50 Google Solution Challenge, first prize at Aavishkar, two patent applications filed, three flagship projects"/>
+
+## About me
+
+Hi! I'm **Chaitali Mhetras**, a Computer Science Engineering student at **Nagesh Karajagi Orchid College of Engineering & Technology, Solapur**, graduating in 2027.
+
+I'm a backend-first, full-stack developer with a passion for Java, scalable web applications, AI and blockchain. I enjoy practical problem-solving, building projects from concept to deployment, research and participating in developer communities.
+
+```typescript
+const chaitali = {
+  role: "Software Developer",
+  focus: ["Java", "Spring Boot", "Backend", "Full-stack"],
+  exploring: ["AI & ML", "Web3", "Product innovation"],
+  location: "Solapur, Maharashtra, India",
+  interests: ["Open source", "DSA", "Research", "Hackathons"],
+  openTo: ["Internships", "Graduate software engineering roles"],
+};
+```
+
+- Former **Android Development Lead**, Google Developer Groups on Campus.
+- **GirlScript Summer of Code** Campus Ambassador and contributor.
+- Outside technology: reading, singing, painting and learning new things.
+
+## Featured projects
+
+### 🎓 BookMyCampus — Smart Campus Resource Booking System
+**Google Solution Challenge 2026 · Top 50 Teams** | Full-stack · EdTech | Live project
+
+A centralized platform for students, faculty and administrators to discover, reserve and manage campus resources.
+
+- Real-time availability, conflict detection and transaction-safe bookings using MySQL row locks and ACID transactions.
+- Role-based access, approval workflows, QR entry passes and email notifications.
+- Google OAuth, Calendar and Maps integrations, analytics and CampusMitra AI chatbot.
+
+**Stack:** React · Node.js · Express.js · MySQL · Tailwind CSS · Vite · Google APIs · Gemini API · FullCalendar · Recharts
+
+[View case study →](https://chaitali1105.github.io/projects/bookmycampus/) · [Live demo →](https://bookmycampus-3.onrender.com)
+
+### 🧠 Manas Mitra — AI-Based Cognitive Gaming & Memory Assistance
+**Final-year project · Patent application filed** | AI · Healthcare technology | In development
+
+An accessible software platform exploring personalized cognitive activities and memory assistance for elderly people living with dementia, particularly in India's North Eastern Region.
+
+- Cognitive assessment, adaptive games, performance tracking and caregiver insights.
+- Age-adaptive framework; ongoing scope includes memory tools, reminders and caregiver alerts.
+
+**Stack:** React · Tailwind CSS · JavaScript · Spring Boot · Python · REST APIs · AI
+
+[View case study →](https://chaitali1105.github.io/projects/manas-mitra/)
+
+### 🔗 HashPapers — Web3-Based DeSci Research Publishing
+**Orchathon 2025 · Special Recognition** | Web3 · Research · AI
+
+A decentralized science publishing concept combining blockchain provenance, distributed document storage and AI-assisted research verification.
+
+- Research publishing, wallet authentication and verifiable records.
+- IPFS/Pinata document storage and AI-assisted plagiarism verification.
+
+**Stack:** Next.js · React · TypeScript · Node.js · Express.js · PostgreSQL · Polygon · IPFS · Pinata · MetaMask · WalletConnect · OpenAI API
+
+[View case study →](https://chaitali1105.github.io/projects/hashpapers/)
+
+<details>
+<summary><b>More projects in my toolkit (6)</b></summary>
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| **EcoPulse** | Smart energy management; first prize at DBATU Aavishkar zonal round | Energy research, innovation |
+| **CineMind** | Movies and series recommendation using cosine similarity and KNN | Python, ML |
+| **Career Guidance System** | Student assessment and career recommendations | Spring Boot, React, Supabase |
+| **Quizzy** | Web-based quiz and assessment platform | PHP, MySQL |
+| **Website Builder** | Responsive website building platform developed during internship | HTML, CSS, JavaScript, PHP, MySQL |
+| **University Examination System** | Relational database for student, subject, examination and result management | SQL, MySQL |
+
+</details>
+
+## Technical toolkit
+
+**Primary stack** — Java · Spring Boot · React · JavaScript · MySQL · REST APIs
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-006AC7?style=flat-square&logo=microsoftazure&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+| Area | Technologies |
+| :--- | :--- |
+| **Programming** | Java · Python · C · C++ · JavaScript · TypeScript · Kotlin · SQL · PHP |
+| **Backend** | Spring Boot · Spring · Node.js · Express.js · Django · Java Servlets · REST APIs · Apache Tomcat · JPA · JDBC |
+| **Frontend** | React · Next.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Vite · shadcn/ui |
+| **Databases** | MySQL · Oracle · PostgreSQL · Supabase · SQLite · H2 · DBMS |
+| **AI & ML** | NumPy · Pandas · Matplotlib · Machine Learning · Deep Learning · Recommender Systems · Generative AI · Gemini API · OpenAI API |
+| **Web3** | Blockchain · Polygon · IPFS · Pinata · MetaMask · WalletConnect |
+| **Mobile** | Android Studio · Android SDK · Kotlin · Java · SQLite · Android APIs |
+| **Tools & cloud** | Azure · Git · GitHub · Postman · VS Code · PyCharm · XAMPP · MySQL Workbench · Oracle SQL Developer · Render · Vercel |
+| **Core computer science** | DSA · OOP · Operating Systems · Computer Networks · DBMS · Software Engineering · Cloud Computing · Big Data Analytics |
+
+## Achievements & recognition
+
+| Achievement | Recognition |
+| :--- | :--- |
+| 🏆 **Google Solution Challenge 2026** | Top 50 Teams — BookMyCampus |
+| 🥇 **Aavishkar 2025, DBATU Zonal Round** | First Prize — EcoPulse, qualified for final round (15 Nov 2025) |
+| 🌟 **Orchathon 2K25, National-level Hackathon** | Special Recognition — HashPapers (Apr 2025) |
+| 🥈 **Kalpak 2K25 — Intercollegiate Technical Quiz** | Second Position, Siddheshwar Women's College of Engineering (11 Oct 2025) |
+| 👩‍💻 **Google Developer Groups on Campus** | Android Development Lead (2025–2026) |
+| 🎖️ **NPTEL — Design & Analysis of Algorithms** | Elite + Silver (Feb 2025) |
+| 🌱 **GirlScript Summer of Code** | Campus Ambassador and contributor |
+
+## Research & innovation
+
+Two patent applications filed in September 2026:
+
+| Application | Status / Project |
+| :--- | :--- |
+| **AI-Powered Age-Adaptive Cognitive Assessment and Dementia Care Framework** | Application No. `202621116063` · [Manas Mitra](https://chaitali1105.github.io/projects/manas-mitra/) |
+| **Campus Resource & Facility Booking Management System** | Application No. `20261115919` · [BookMyCampus](https://chaitali1105.github.io/projects/bookmycampus/) |
+
+*Applications filed — not represented as granted patents.*
+
+## Experience & community
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| **Android Development Lead** | Google Developer Groups on Campus, NKOCET | Oct 2025 – Oct 2026 |
+| **Web Development Volunteer** | Google Developer Groups on Campus, NKOCET | 2024–2025 |
+| **Web Development Intern** | BraveSoft Advisory · Website Builder development | Jan 2023 – Jan 2024 |
+| **Campus Ambassador & Contributor** | GirlScript Summer of Code | Open-source community |
+
+## Education
+
+| Program | Institution | Result |
+| :--- | :--- | :--- |
+| **B.Tech — Computer Science & Engineering** (2024–2027) | Nagesh Karajagi Orchid College of Engineering & Technology, Solapur | 8.06 CGPA |
+| **Diploma — Computer Technology** (2021–2024) | Solapur Education Society's Polytechnic | 89.60% |
+| **SSC** (2021) | Jnana Prabodhini Prashala, Solapur | 94.60% |
+
+## Certifications & training
+
+<details open>
+<summary><b>Technical certifications (12)</b></summary>
+
+| Certification | Issuer | Date |
+| :--- | :--- | :--- |
+| Azure Fundamentals | Microsoft | May 2026 |
+| Azure AI Fundamentals – Generative AI | Microsoft | Nov 2025 |
+| Design & Analysis of Algorithms — Elite + Silver | NPTEL | Feb 2025 |
+| Student Expert | Postman | Oct 2024 |
+| Java Basic | HackerRank | Sep 2024 |
+| Python Part 1 | Infosys Springboard | Feb 2024 |
+| JavaScript | Infosys Springboard | Jul 2024 |
+| Java Fundamentals | Scaler | Jul 2023 |
+| Introduction to Cybersecurity | Cisco | Jan 2023 |
+| Introduction to Networks | Cisco | — |
+| Data Structures in C | Great Learning | Jul 2024 |
+| Python (120 hours) | MKCL KLiC | Oct 2025 |
+
+</details>
+
+<details>
+<summary><b>Professional training (3)</b></summary>
+
+- **Giri Tech Hub Pvt. Ltd., Pune** — 18–23 May 2026
+- **Aptech Campus Recruitment Training Program** — 26–31 March 2026
+- **Zensar Employee Skills Development Program** — 8–13 January 2026
+
+</details>
+
+## Developer activity
+
+Explore my work, problem-solving practice and open-source activity in one place.
+
+| Platform | Explore |
+| :--- | :--- |
+| **GitHub** | [Repositories and source code](https://github.com/Chaitali1105?tab=repositories) · [Profile and contribution history](https://github.com/Chaitali1105) |
+| **LeetCode** | [Data structures and algorithm practice](https://leetcode.com/u/chaitali1105/) |
+| **HackerRank** | [Coding practice and Java certification](https://www.hackerrank.com/profile/chaitali1105) |
+| **LinkedIn** | [Professional updates and network](https://www.linkedin.com/in/chaitali-mhetras-86650025a) |
+
+## Let's connect
+
+I'm open to **internships, graduate software developer roles, backend/full-stack opportunities and meaningful technical collaborations.**
+
+- 🌐 Portfolio: [chaitali1105.github.io](https://chaitali1105.github.io/)
+- 📄 [View my résumé](https://drive.google.com/file/d/1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT/view?usp=sharing)
+- 💼 [LinkedIn](https://www.linkedin.com/in/chaitali-mhetras-86650025a)
+- 📬 [chaitali1105@gmail.com](mailto:chaitali1105@gmail.com)
+
+---
+
+<div align="center">
+
+`while (curiosity) { learn(); build(); improve(); }`
+
+**Designed with curiosity. Developed with determination.**
+
+</div>

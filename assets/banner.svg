@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="308" viewBox="0 0 1100 308" role="img" aria-labelledby="title desc">
+<title id="title">Chaitali Mhetras — Java and Full-Stack Developer</title><desc id="desc">Purple and cyan developer terminal banner with availability and a code motif.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172A"/><stop offset="1" stop-color="#0C1020"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#7C3AED" stop-opacity=".28"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+ <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D9CCFF"/><stop offset=".7" stop-color="#A78BFA"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#B0B8D8" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1100" height="308" rx="19" fill="url(#bg)"/>
+<rect width="1100" height="308" rx="19" fill="url(#grid)"/>
+<ellipse cx="889" cy="90" rx="309" ry="188" fill="url(#glow)"/>
+<rect x="1" y="1" width="1098" height="306" rx="18" fill="none" stroke="#44415F"/>
+<path d="M28 1H384" stroke="#9A79FF" stroke-width="2" stroke-linecap="round"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<rect x="42" y="29" width="218" height="30" rx="15" fill="#12312F" stroke="#235954"/>
+<circle cx="58" cy="44" r="4.5" fill="#52E8B0"/>
+<text x="71" y="49" font-size="12" fill="#A8F3D7" font-weight="600">AVAILABLE FOR OPPORTUNITIES</text>
+<text x="42" y="86" font-size="15" fill="#6EE7E9">~/chaitali.dev</text><text x="194" y="86" font-size="15" fill="#8995B1">// hello_world</text>
+</g>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<text x="40" y="142" font-size="49" font-weight="800" fill="#F4F7FF" letter-spacing="-1">Chaitali Mhetras</text>
+<text x="41" y="184" font-size="23" font-weight="650" fill="url(#name)">Java &amp; Full-Stack Developer</text>
+<text x="42" y="217" font-size="16" fill="#A8B2C9">Backend engineering · AI · Web3 · Product innovation</text>
+<text x="42" y="240" font-size="15" fill="#BAC4DB">Computer Science Engineering • Class of 2027</text>
+</g>
+<g transform="translate(646 38)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+<rect width="410" height="232" rx="12" fill="#101827" stroke="#4A4B70"/>
+<path d="M0 35H410" stroke="#334058"/>
+<circle cx="19" cy="18" r="4.5" fill="#FB7185"/><circle cx="34" cy="18" r="4.5" fill="#FBBF24"/><circle cx="49" cy="18" r="4.5" fill="#6EE7B7"/>
+<text x="204" y="22" text-anchor="middle" fill="#B3BCD2" font-size="12">developer.ts</text>
+<g font-size="14"><text x="17" y="64" fill="#727E99">01</text><text x="50" y="64" fill="#C4B5FD">const <tspan fill="#E5EAF7">developer = {</tspan></text>
+<text x="17" y="90" fill="#727E99">02</text><text x="64" y="90" fill="#B0CBFF">focus: <tspan fill="#6EE7B7">"Java &amp; Spring Boot",</tspan></text>
+<text x="17" y="116" fill="#727E99">03</text><text x="64" y="116" fill="#B0CBFF">building: <tspan fill="#6EE7B7">"impactful products",</tspan></text>
+<text x="17" y="142" fill="#727E99">04</text><text x="64" y="142" fill="#B0CBFF">mindset: <tspan fill="#6EE7B7">"deterministic",</tspan></text>
+<text x="17" y="168" fill="#727E99">05</text><text x="64" y="168" fill="#B0CBFF">openToWork: <tspan fill="#FBBF24">true</tspan></text>
+<text x="17" y="194" fill="#727E99">06</text><text x="50" y="194" fill="#E5EAF7">};</text></g>
+<path d="M0 208H410" stroke="#334058"/><text x="17" y="224" font-size="11" fill="#8290AF">main</text><text x="393" y="224" text-anchor="end" font-size="11" fill="#6EE7B7">● ready to build</text>
+</g>
+<g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#8EDDE0">
+<path d="M42 269H65" stroke="#75D9E4" stroke-width="2"/><text x="76" y="274">learn(); build(); improve();</text>
+</g>
+</svg>

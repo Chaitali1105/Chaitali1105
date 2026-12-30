@@ -4,7 +4,6 @@
 
 <a href="https://chaitali1105.github.io/"><img src="./assets/portfolio.svg" alt="PORTFOLIO" width="120"/></a>
 <a href="https://www.linkedin.com/in/chaitali-mhetras-86650025a"><img src="./assets/linkedin.svg" alt="LINKEDIN" width="120"/></a>
-<a href="https://leetcode.com/u/chaitali1105/"><img src="./assets/leetcode.svg" alt="LEETCODE" width="120"/></a>
 <a href="https://www.hackerrank.com/profile/chaitali1105"><img src="./assets/hackerrank.svg" alt="HACKERRANK" width="120"/></a>
 <a href="https://drive.google.com/file/d/1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT/view?usp=sharing"><img src="./assets/resume.svg" alt="RESUME" width="120"/></a>
 <a href="mailto:chaitali1105@gmail.com"><img src="./assets/email.svg" alt="EMAIL" width="120"/></a>
@@ -189,7 +188,6 @@ Explore my work, problem-solving practice and open-source activity in one place.
 | Platform | Explore |
 | :--- | :--- |
 | **GitHub** | [Repositories and source code](https://github.com/Chaitali1105?tab=repositories) · [Profile and contribution history](https://github.com/Chaitali1105) |
-| **LeetCode** | [Data structures and algorithm practice](https://leetcode.com/u/chaitali1105/) |
 | **HackerRank** | [Coding practice and Java certification](https://www.hackerrank.com/profile/chaitali1105) |
 | **LinkedIn** | [Professional updates and network](https://www.linkedin.com/in/chaitali-mhetras-86650025a) |
 

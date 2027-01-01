@@ -67,7 +67,7 @@ A centralized platform for students, faculty and administrators to discover, res
 
 **Stack:** React · Node.js · Express.js · MySQL · Tailwind CSS · Vite · Google APIs · Gemini API · FullCalendar · Recharts
 
-[View case study →](https://chaitali1105.github.io/projects/bookmycampus/) · [Live demo →](https://bookmycampus-3.onrender.com)
+[View case study →](https://chaitali1105.github.io/projects/bookmycampus/) · [Live demo →](https://bookmycampus-three.vercel.app/my-bookings)
 
 ### 🧠 Manas Mitra — AI-Based Cognitive Gaming & Memory Assistance
 **Final-year project · Patent application filed** | AI · Healthcare technology | In development
@@ -94,10 +94,11 @@ A decentralized science publishing concept combining blockchain provenance, dist
 [View case study →](https://chaitali1105.github.io/projects/hashpapers/)
 
 <details>
-<summary><b>More projects in my toolkit (6)</b></summary>
+<summary><b>More projects in my toolkit (7)</b></summary>
 
 | Project | Description | Technology |
 | :--- | :--- | :--- |
+| **[ReadNest](https://readnest-phi.vercel.app/)** | Full-stack reading list manager with book search, progress tracking, recommendations and reading goals · [Live demo](https://readnest-phi.vercel.app/) | React, TypeScript, Tailwind CSS, Express.js, Vercel |
 | **EcoPulse** | Smart energy management; first prize at DBATU Aavishkar zonal round | Energy research, innovation |
 | **CineMind** | Movies and series recommendation using cosine similarity and KNN | Python, ML |
 | **Career Guidance System** | Student assessment and career recommendations | Spring Boot, React, Supabase |

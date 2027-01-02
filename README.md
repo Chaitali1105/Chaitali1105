@@ -95,7 +95,7 @@ A full-stack cognitive wellness and memory assistance platform for older adults,
 *Free-tier deployment; initial loading may take 50–60 seconds or longer after inactivity. Use fictional data for the demo. This is a cognitive wellness and practice application, not a diagnostic or treatment tool. Cloud database integration is reported in the latest project update; production persistence and security validation are still pending.*
 
 ### 🔗 HashPapers — Web3-Based DeSci Research Publishing
-**Orchathon 2025 · Special Recognition** | Web3 · Research · AI
+**Orchathon 2025 · Special Recognition** | Web3 · Research · AI | **Live portfolio demo**
 
 A decentralized science publishing concept combining blockchain provenance, distributed document storage and AI-assisted research verification.
 
@@ -104,7 +104,9 @@ A decentralized science publishing concept combining blockchain provenance, dist
 
 **Stack:** Next.js · React · TypeScript · Node.js · Express.js · PostgreSQL · Polygon · IPFS · Pinata · MetaMask · WalletConnect · OpenAI API
 
-[View case study →](https://chaitali1105.github.io/projects/hashpapers/)
+[View case study →](https://chaitali1105.github.io/projects/hashpapers/) · [Live demo →](https://hashpapers-chaitali.onrender.com/) · [Source code →](https://github.com/Chaitali1105/DeSci)
+
+*Read-only deployment on Render; paper publishing, peer review submissions and AI analysis are not enabled in this preview.*
 
 <details>
 <summary><b>More projects in my toolkit (7)</b></summary>

@@ -70,16 +70,29 @@ A centralized platform for students, faculty and administrators to discover, res
 [View case study →](https://chaitali1105.github.io/projects/bookmycampus/) · [Live demo →](https://bookmycampus-three.vercel.app/my-bookings)
 
 ### 🧠 Manas Mitra — AI-Based Cognitive Gaming & Memory Assistance
-**Final-year project · Patent application filed** | AI · Healthcare technology | In development
+**Final-year project · Patent application filed** | AI · Healthcare technology | **Deployed · Demo ready**
 
-An accessible software platform exploring personalized cognitive activities and memory assistance for elderly people living with dementia, particularly in India's North Eastern Region.
+A full-stack cognitive wellness and memory assistance platform for older adults, especially people living with dementia, with a focus on India's North Eastern Region. It combines accessible cognitive practice, memory tools, progress insights and consent-based caregiver support.
 
-- Cognitive assessment, adaptive games, performance tracking and caregiver insights.
-- Age-adaptive framework; ongoing scope includes memory tools, reminders and caregiver alerts.
+**Live project:** [Open Manas Mitra →](https://manas-mitra-chaitali.onrender.com/signup) · [Source code (manas-mitra-cloud) →](https://github.com/Chaitali1105/manasmitra1/tree/manas-mitra-cloud/manasmitra_updated_project-main) · [View case study →](https://chaitali1105.github.io/projects/manas-mitra/)
 
-**Stack:** React · Tailwind CSS · JavaScript · Spring Boot · Python · REST APIs · AI
+**Completed functionality**
 
-[View case study →](https://chaitali1105.github.io/projects/manas-mitra/)
+- Randomized assessments without duplication, with questions in 8 languages.
+- 25 cognitive games (including Chess, Number Trail and Sum Partners), 25 separate video tutorials, 14 new learning activities and rotating exercises.
+- Daily challenge tracking, dynamic progress and performance analytics, plus automatically unlocked achievements.
+- Downloadable Word (.docx) progress reports.
+- Memory photo upload, storage, retrieval and deletion with details; AES-256-GCM encryption for new memory photos.
+- Personalized built-in AI assistant, updated resource links, help center FAQs and support-ticket submission.
+- Family dashboard with monthly summaries, role-based caregiver access for doctors, family and caregivers, consent-based sharing and access revocation.
+- Updated authentication, session management, saved preferences, accessibility controls and elderly-friendly responsive design. All 25 game screens were checked at mobile width.
+- Frontend, backend APIs and cloud database integration; deployed on Render for demonstration.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Node.js · Next.js API Routes · TiDB Cloud (MySQL-compatible) · MySQL2 · AES-256-GCM · Render · GitHub
+
+**Remaining improvements:** complete multilingual coverage across all screens, external generative AI and Telegram integration, email password recovery configuration, and final production security and data persistence verification.
+
+*Free-tier deployment; initial loading may take 50–60 seconds or longer after inactivity. Use fictional data for the demo. This is a cognitive wellness and practice application, not a diagnostic or treatment tool. Cloud database integration is reported in the latest project update; production persistence and security validation are still pending.*
 
 ### 🔗 HashPapers — Web3-Based DeSci Research Publishing
 **Orchathon 2025 · Special Recognition** | Web3 · Research · AI

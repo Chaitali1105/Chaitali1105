@@ -109,17 +109,15 @@ A decentralized science publishing concept combining blockchain provenance, dist
 *Read-only deployment on Render; paper publishing, peer review submissions and AI analysis are not enabled in this preview.*
 
 <details>
-<summary><b>More projects in my toolkit (7)</b></summary>
+<summary><b>More projects in my toolkit (5)</b></summary>
 
 | Project | Description | Technology |
 | :--- | :--- | :--- |
 | **[ReadNest](https://readnest-phi.vercel.app/)** | Full-stack reading list manager with book search, progress tracking, recommendations and reading goals · [Live demo](https://readnest-phi.vercel.app/) | React, TypeScript, Tailwind CSS, Express.js, Vercel |
-| **EcoPulse** | Smart energy management; first prize at DBATU Aavishkar zonal round | Energy research, innovation |
-| **CineMind** | Movies and series recommendation using cosine similarity and KNN | Python, ML |
+| **EcoPulse** | Smart energy management hardware project; first prize at DBATU Aavishkar zonal round · [Live frontend demo](https://chaitali1105.github.io/EcoPulse/?v=5#demo) | Energy research, innovation |
 | **Career Guidance System** | Student assessment and career recommendations | Spring Boot, React, Supabase |
 | **Quizzy** | Web-based quiz and assessment platform | PHP, MySQL |
 | **Website Builder** | Responsive website building platform developed during internship | HTML, CSS, JavaScript, PHP, MySQL |
-| **University Examination System** | Relational database for student, subject, examination and result management | SQL, MySQL |
 
 </details>
 
